@@ -1,0 +1,122 @@
+const books = [
+  {
+    id: 1,
+    title: "LaravelProject – Mini Shop",
+    description: "Application e-commerce full stack avec Laravel, panier d'achat, paiement et gestion des produits.",
+    stack: ["Laravel", "MySQL", "Bootstrap", "PHP"],
+    color: "#f43f5e",
+    gradient: "linear-gradient(135deg, #f43f5e 0%, #ec4899 100%)",
+    file: "docs/MINISHOP.pdf",
+    category: "Web",
+    isNew: false,
+    addedDate: "2025-03-10"
+  },
+  {
+    id: 2,
+    title: "SmartGrid Optimizer",
+    description: "Optimisation réseau électrique intelligent avec algorithmes d'IA et supervision IoT en temps réel.",
+    stack: ["Python", "Simulation", "IoT", "Algorithmes"],
+    color: "#00f5ff",
+    gradient: "linear-gradient(135deg, #00f5ff 0%, #0ea5e9 100%)",
+    file: "docs/smartgrid.pdf",
+    category: "IA & Data",
+    isNew: false,
+    addedDate: "2025-01-15"
+  },
+  {
+    id: 3,
+    title: "Django Notes – API REST",
+    description: "Application de prise de notes avec API REST Django, authentification JWT et interface moderne.",
+    stack: ["Django", "Python", "REST API", "JWT"],
+    color: "#10b981",
+    gradient: "linear-gradient(135deg, #10b981 0%, #059669 100%)",
+    file: "docs/DJANGONOTES.pdf",
+    category: "Web",
+    isNew: false,
+    addedDate: "2025-02-20"
+  },
+  {
+    id: 4,
+    title: "PlayerPredict – IA Football",
+    description: "Prédiction de performances de joueurs de football grâce au Machine Learning et analyse statistique.",
+    stack: ["Python", "Scikit-learn", "Pandas", "ML"],
+    color: "#8b5cf6",
+    gradient: "linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%)",
+    file: "docs/Rapport-PlayerPredict.pdf",
+    category: "IA & Data",
+    isNew: true,
+    addedDate: "2025-12-01"
+  },
+  {
+    id: 5,
+    title: "Telecom Churn Analysis",
+    description: "Analyse et prédiction du churn client dans les télécommunications avec modèles prédictifs avancés.",
+    stack: ["Python", "TensorFlow", "Pandas", "Data Science"],
+    color: "#f97316",
+    gradient: "linear-gradient(135deg, #f97316 0%, #ea580c 100%)",
+    file: "docs/TELECOM-CHURN.pdf",
+    category: "IA & Data",
+    isNew: false,
+    addedDate: "2025-04-05"
+  },
+  {
+    id: 6,
+    title: "ERP SmartStock – Gestion Stock",
+    description: "Système ERP de gestion de stock avec tableau de bord analytique, rapports automatisés en JEE.",
+    stack: ["Java EE", "JSF", "JPA", "MySQL"],
+    color: "#eab308",
+    gradient: "linear-gradient(135deg, #eab308 0%, #ca8a04 100%)",
+    file: "docs/erpJeeSMARTSTOCK.pdf",
+    category: "Desktop",
+    isNew: false,
+    addedDate: "2024-11-20"
+  },
+  {
+    id: 7,
+    title: "ERP Mobile – Application",
+    description: "Version mobile de l'application ERP, interface adaptée pour tablettes et smartphones Android.",
+    stack: ["Android", "Java", "SQLite", "Material Design"],
+    color: "#06b6d4",
+    gradient: "linear-gradient(135deg, #06b6d4 0%, #0891b2 100%)",
+    file: "docs/erpmobile.pdf",
+    category: "Mobile",
+    isNew: false,
+    addedDate: "2025-01-08"
+  },
+  {
+    id: 8,
+    title: "Hospital UML – Modélisation",
+    description: "Modélisation UML complète d'un système de gestion hospitalière : diagrammes de classes, séquences et cas d'usage.",
+    stack: ["UML", "Merise", "Analyse", "Conception"],
+    color: "#64748b",
+    gradient: "linear-gradient(135deg, #64748b 0%, #475569 100%)",
+    file: "docs/hospital_uml.pdf",
+    category: "Desktop",
+    isNew: false,
+    addedDate: "2024-10-15"
+  },
+  {
+    id: 9,
+    title: "Java Projet – Application",
+    description: "Application Java orientée objet avec interface graphique Swing, architecture MVC et base de données.",
+    stack: ["Java", "Swing", "JDBC", "MySQL"],
+    color: "#ef4444",
+    gradient: "linear-gradient(135deg, #ef4444 0%, #dc2626 100%)",
+    file: "docs/java_projet.pdf",
+    category: "Desktop",
+    isNew: false,
+    addedDate: "2024-09-30"
+  },
+  {
+    id: 10,
+    title: "DevOps – CI/CD Pipeline",
+    description: "Mise en place d'un pipeline CI/CD complet avec Docker, Jenkins et déploiement automatisé sur cloud.",
+    stack: ["Docker", "Jenkins", "GitHub Actions", "Linux"],
+    color: "#7c3aed",
+    gradient: "linear-gradient(135deg, #7c3aed 0%, #6d28d9 100%)",
+    file: "docs/DevOps.pdf",
+    category: "DevOps",
+    isNew: true,
+    addedDate: "2026-01-10"
+  }
+];

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>📚 Docs by Anas Haddou – Bibliothèque de Projets</title>
+  <meta name="description" content="Bibliothèque numérique des rapports et projets d'Anas Haddou – Web, IA, Mobile, DevOps." />
+  <meta name="author" content="Anas Haddou" />
+  <meta property="og:title" content="Docs by Anas Haddou" />
+  <meta property="og:description" content="Explore mes projets en format livre interactif." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Background decorations -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow-2" aria-hidden="true"></div>
+
+  <div class="app-wrapper">
+    <!-- ── HEADER ── -->
+    <header class="site-header" role="banner">
+      <div class="header-inner">
+        <a href="/" class="logo" aria-label="Accueil – Docs by Anas Haddou">
+          <span class="logo-icon">📚</span>
+          <span class="logo-text">
+            <span class="logo-title">Docs by Anas Haddou</span>
+            <span class="logo-sub">Bibliothèque de Projets</span>
+          </span>
+        </a>
+        <div class="header-stats" aria-label="Statistiques de la bibliothèque">
+          <div class="stat-item">
+            <span class="stat-number" id="totalBooks">10</span>
+            <span class="stat-label">Projets</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-number" id="totalViews">0</span>
+            <span class="stat-label">Lectures</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-number" id="bookmarkedCount">0</span>
+            <span class="stat-label">Favoris</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main role="main">
+      <!-- ── HERO ── -->
+      <section class="hero" aria-labelledby="heroTitle">
+        <div class="hero-badge">
+          <span class="dot" aria-hidden="true"></span>
+          Bibliothèque Interactive
+        </div>
+        <h1 id="heroTitle">
+          Mes Rapports<br />
+          <span class="gradient-text">de Projets</span>
+        </h1>
+        <p>Explorez mes projets sous forme de livres interactifs. Navigation page par page, marque-pages et bien plus.</p>
+      </section>
+
+      <!-- ── CONTROLS ── -->
+      <section class="controls" aria-label="Recherche et filtres">
+        <div class="search-wrapper">
+          <span class="search-icon" aria-hidden="true">🔍</span>
+          <input
+            type="search"
+            id="searchInput"
+            placeholder="Rechercher un projet, une technologie…"
+            autocomplete="off"
+            aria-label="Rechercher un projet"
+          />
+        </div>
+        <div class="filters" role="group" aria-label="Filtrer par catégorie">
+          <button class="filter-btn active" data-filter="all" id="filterAll">Tous</button>
+          <button class="filter-btn" data-filter="Web" id="filterWeb">🌐 Web</button>
+          <button class="filter-btn" data-filter="IA & Data" id="filterIA">🤖 IA & Data</button>
+          <button class="filter-btn" data-filter="Mobile" id="filterMobile">📱 Mobile</button>
+          <button class="filter-btn" data-filter="Desktop" id="filterDesktop">🖥️ Desktop</button>
+          <button class="filter-btn" data-filter="DevOps" id="filterDevOps">⚙️ DevOps</button>
+        </div>
+      </section>
+
+      <!-- ── LIBRARY GRID ── -->
+      <section class="library-section" aria-label="Liste des projets">
+        <div class="section-header">
+          <h2 class="section-title">📖 Bibliothèque</h2>
+          <span class="results-count" id="resultsCount" aria-live="polite"></span>
+        </div>
+        <div class="books-grid" id="booksGrid" role="list">
+          <!-- Cards injected by main.js -->
+        </div>
+      </section>
+    </main>
+
+    <!-- ── FOOTER ── -->
+    <footer class="site-footer" role="contentinfo">
+      <p>Conçu avec ♥ par <a href="https://github.com/AnasHaddou" target="_blank" rel="noopener">Anas Haddou</a></p>
+      <p>Tous les droits réservés © <span id="footerYear"></span></p>
+    </footer>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Zoom indicator -->
+  <div class="zoom-indicator" id="zoomIndicator" aria-hidden="true"></div>
+
+  <script src="books.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

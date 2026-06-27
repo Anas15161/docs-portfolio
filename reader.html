@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lecteur – Docs by Anas Haddou</title>
+  <meta name="description" content="Lecture interactive des rapports de projets d'Anas Haddou." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="reader-layout" id="readerLayout">
+
+    <!-- ── READER HEADER ── -->
+    <header class="reader-header" role="banner">
+      <a href="/" class="reader-back" id="backBtn" title="Retour à la bibliothèque">
+        ← Bibliothèque
+      </a>
+
+      <div class="reader-title-area">
+        <div class="reader-book-title" id="readerTitle">Chargement…</div>
+        <div class="reader-book-meta" id="readerMeta"></div>
+      </div>
+
+      <div class="reader-controls" role="toolbar" aria-label="Contrôles du lecteur">
+        <button class="ctrl-btn" id="zoomOutBtn" title="Dézoomer (-)">
+          🔍 −
+        </button>
+        <button class="ctrl-btn" id="zoomResetBtn" title="Réinitialiser le zoom" style="min-width:50px;justify-content:center;">
+          <span id="zoomLevel">100%</span>
+        </button>
+        <button class="ctrl-btn" id="zoomInBtn" title="Zoomer (+)">
+          🔍 +
+        </button>
+
+        <button class="ctrl-btn" id="bookmarkBtn" title="Marque-page">
+          🔖 Marquer
+        </button>
+
+        <a class="ctrl-btn primary" id="downloadBtn" download title="Télécharger le PDF">
+          ⬇ Télécharger
+        </a>
+
+        <button class="ctrl-btn" id="fullscreenBtn" title="Plein écran">
+          ⛶ Plein écran
+        </button>
+      </div>
+    </header>
+
+    <!-- ── PROGRESS SLIDER ── -->
+    <div class="reader-progress-bar" role="none">
+      <div class="reader-progress-fill" id="progressFill"></div>
+      <input
+        type="range"
+        class="reader-progress-slider"
+        id="progressSlider"
+        min="1" max="1" value="1"
+        aria-label="Progression de lecture"
+      />
+    </div>
+
+    <!-- ── PDF VIEWPORT ── -->
+    <main class="pdf-viewport" id="pdfViewport" role="main" aria-label="Visionneuse PDF">
+      <div class="pdf-loading" id="pdfLoading">
+        <div class="loader-ring" aria-hidden="true"></div>
+        <p class="loader-text">Chargement du document…</p>
+      </div>
+
+      <div class="pdf-page-wrapper" id="pdfPageWrapper" style="display:none;">
+        <div class="pdf-canvas-container" id="canvasContainer">
+          <canvas id="pdfCanvas" aria-label="Page du PDF"></canvas>
+          <div class="page-turn-overlay" aria-hidden="true"></div>
+        </div>
+      </div>
+    </main>
+
+    <!-- ── READER FOOTER ── -->
+    <footer class="reader-footer" role="contentinfo">
+      <button class="nav-btn" id="prevBtn" disabled aria-label="Page précédente">
+        ← Précédent
+      </button>
+
+      <div class="page-counter" aria-live="polite" aria-atomic="true">
+        Page <strong id="currentPageDisplay">1</strong> sur <strong id="totalPagesDisplay">–</strong>
+      </div>
+
+      <div class="page-input-wrap" aria-label="Aller à la page">
+        <input
+          type="number"
+          id="pageGoInput"
+          min="1" max="9999" value="1"
+          aria-label="Numéro de page"
+          title="Entrez un numéro de page"
+        />
+        <button class="page-go-btn" id="pageGoBtn">Aller</button>
+      </div>
+
+      <button class="nav-btn" id="nextBtn" disabled aria-label="Page suivante">
+        Suivant →
+      </button>
+    </footer>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <!-- Zoom indicator -->
+  <div class="zoom-indicator" id="zoomIndicator" aria-hidden="true"></div>
+
+  <!-- PDF.js from CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+  <script src="books.js"></script>
+  <script src="reader.js"></script>
+</body>
+</html>
